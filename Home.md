@@ -13,8 +13,8 @@ Left Mouse Button - This button does different things when character are in diff
 </p>
 <p>
 Right Mouse Button - This button changes your characters state (Ex: You click on an enemy once you have reached the enemy you'll be in a combat state)
-    Click On Enemy: This will put your character in the combat state
-    Click On PickUp: This will put your character in the Carrying state
-    Click Off PickUp: Your character will drop the item and move to this position
+<div>Click On Enemy: This will put your character in the combat state</div>
+<div>Click On PickUp: This will put your character in the Carrying state</div>
+<div>Click Off PickUp: Your character will drop the item and move to this position</div>
 </p>
 </body>
